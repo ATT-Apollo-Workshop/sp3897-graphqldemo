@@ -32,6 +32,6 @@ subscription:
 persisted_queries:
   enabled: true
   safelist:
-    enabled: true
+    enabled: false
 apq:
   enabled: false
